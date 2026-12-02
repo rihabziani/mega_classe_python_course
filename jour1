@@ -15,7 +15,7 @@ names=["alice", "Jack"]
 coordinates=(10,20)
 
 #Dictionnary
-person=
+person={"name" : "Alice", "age":25}
 
 #Boleans
 is_student=False
@@ -25,5 +25,22 @@ is_girl=True
 print("Hello AI World!")
 
 #Exercise 2 :
+#Define variables of differents data types
+integer_var= 10
+float_var=3.14
+string_var="AI"
+list_var=[1, 2,3]
+tuple_var=(4,5,6)
+dict_var={"name" : "Alice", "role":"Engeneer"}
+bool_var=True
 
+#Print and manipulate
+print ("Integer " , integer_var)
+print ("float " , float_var)
+print ("String " , string_var + " Bootcamp")
+list_var.append(4)
+print("List" , list_var)
+print("Tuple " , tuple_var)
+print("Dictionnary value " , dict_var["name"])
+print("Boolean " , bool_var)
 
