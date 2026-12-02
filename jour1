@@ -1,0 +1,29 @@
+#Integers and floats 
+age = 7
+
+height=1.75
+
+#Strings
+name= "Alice"
+greeting = "Hello " + name
+print (greeting) 
+
+#List and Tuple
+numbers=[1,3,9]
+names=["alice", "Jack"]
+
+coordinates=(10,20)
+
+#Dictionnary
+person=
+
+#Boleans
+is_student=False
+is_girl=True
+
+#Exercise 1 :
+print("Hello AI World!")
+
+#Exercise 2 :
+
+
