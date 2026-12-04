@@ -63,3 +63,51 @@ for i in range(10) :
 num=int(input ("Enter number: "))
 if num>1 :
     for i in range(2, int(num**0.5) +1):
+        if num % i==0 :
+           print(f"{num} is not a prime number")
+           break 
+    else:
+        print(f"{num} is a prime number")
+else:
+    print(f"{num} is not a prime number")
+
+#Create a Menu-Driven Calculator
+def add(a, b):
+    return a+b
+def substract(a,b):
+    return a-b
+def multiply(a,b):
+    return a*b
+def divide(a,b):
+    if b!=0:
+        return a/b
+    else:
+        return "Division by zero is not allowed"
+
+while True:
+    print("\n Menu :")
+    print("1. Addition")
+    print("2. Substraction")
+    print("3. Multiplication")
+    print("4. Division")
+    print("5. Exit")
+
+    choice=input("Enter your choice :")
+    if choice=="5":
+        print("Exiting Program.")
+        break
+
+    num1=float(input("Enter first number: "))
+    num2=float(input("Enter second number: "))
+
+    if choice=="1":
+        print("Result:", add(num1,num2))
+
+    if choice=="2":
+            print("Result:", substract(num1,num2))
+
+    if choice=="3":
+                print("Result:", multiply(num1,num2))
+    
+    if choice=="4":
+                    print("Result:", divide(num1,num2))
