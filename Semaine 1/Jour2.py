@@ -103,11 +103,11 @@ while True:
     if choice=="1":
         print("Result:", add(num1,num2))
 
-    if choice=="2":
+    elif choice=="2":
             print("Result:", substract(num1,num2))
 
-    if choice=="3":
+    elif choice=="3":
                 print("Result:", multiply(num1,num2))
     
-    if choice=="4":
+    elif choice=="4":
                     print("Result:", divide(num1,num2))
