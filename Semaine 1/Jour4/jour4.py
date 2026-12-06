@@ -22,3 +22,9 @@ print(fruits)
 
 fruits.pop()
 print(fruits)
+
+
+fruits2=["apple", "banana", "cherry","orange","grappe"]
+sliced_fruits=fruits2[1:3]
+print("Sliced fruits")
+print(sliced_fruits)
