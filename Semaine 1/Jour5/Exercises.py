@@ -4,6 +4,12 @@ import re
 #Exercise 1 :Create a text cleaner 
 def clean_text(text):
     #Remove punctuation \w 
+    #Documentatio regex https://docs.python.org/3/library/re.html 
+    # r"..." est une chaîne brute : Python n'interprète pas les \ et les transmet tels quels à la regex.
+    #[...] désigne un seul caractère parmi un ensemble.
+    #^, placé au début des crochets, inverse l'ensemble : « tout sauf ».
+    #\w représente un caractère de mot : lettres (accents compris), chiffres et _.
+    #\s représente un espace blanc : espace, tabulation, retour à la ligne.
     text=re.sub(r"[^\w\s]","",text)
     #Remove extra spaces 
     text=" ".join(text.split())
