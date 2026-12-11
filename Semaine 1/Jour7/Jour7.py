@@ -1,3 +1,5 @@
+#Import du module sys
+import sys
 #Import du module  OS pour intéragir avec le système d'exploitation
 import os
 #Import pour la fonction reduce
@@ -32,4 +34,18 @@ print(list(evenList))
 #Dans cette exemple il va faire la multiplication de tous les éléments de la liste
 product=reduce(lambda x,y: x*y, numbers)
 print(product)
+
+#Module OS
+#Cette focntion sert à imprimer le répertoire de travail
+print(os.getcwd())
+
+#Création d'un répertoire de test
+#os.mkdir("test_dir")
+
+#Suppression du fichier test qu'on a créé manuellement file.txt
+#os.remove("file.txt")
+
+#SYS
+print(sys.argv)
+print(sys.version)
 
