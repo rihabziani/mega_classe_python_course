@@ -34,8 +34,8 @@ def view_tasks(tasks):
     else:
         for task_id, task in tasks.items():
             print(f"[{task_id}] {task['title']} - {task['status']}")
-            print("I want to understand")
-            print(tasks)
+        print("I want to understand the structure of tasks")
+        print(tasks)
 
 # Mark tas as complete
 def mark_task_complete(tasks):
@@ -76,7 +76,7 @@ def main():
         elif choice=="4":
             delete_task(tasks)
         elif choice=="5":
-            save_tasks(tasks)
+            save_tasks(tasks) #Pour sauvegarder les taches dans le fichier .txt avant de quitter 
             print("Goodbye")
             break
         else:
