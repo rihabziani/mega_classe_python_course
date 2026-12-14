@@ -16,6 +16,7 @@ coordinates=(10,20)
 
 #Dictionnary
 person={"name" : "Alice", "age":25}
+print(person)
 
 #Boleans
 is_student=False
