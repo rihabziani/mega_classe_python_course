@@ -54,3 +54,16 @@ print(np.sum(arr))
 print(np.mean(arr))
 #Maximum
 print(np.max(arr))
+
+#indexation => le résultat est 20     50
+arr=np.array([10,20,30,40,50,60])
+print(arr[2])
+print(arr[-1])
+
+#Decoupage  [20 30 40]    [10 20 30]
+print(arr[1:4])
+print(arr[:3])
+
+#Remodelage
+reshaped= arr.reshape[2,3]
+print(reshaped)
