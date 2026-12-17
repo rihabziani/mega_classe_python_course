@@ -9,5 +9,7 @@ dataset[dataset > 25]=0
 print("Modified Dataset: \n", dataset)
 
 #calculate summary stats
-print("Sum: \n")
+print("Sum: ", np.sum(dataset))
+print("Mean: ", np.mean(dataset))
+print("Standard Deviation: ", np.std(dataset))
 
