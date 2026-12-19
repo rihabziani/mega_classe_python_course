@@ -23,9 +23,23 @@ print(df)
 #df=pd.read_excel("data.xlsx")
 
 #Sauvegarder les données
-df = pd.read_csv("data.csv")
+#df = pd.read_csv("data.csv")
 #Sauvegarder les données dans un fichier csv
-df.to_csv("data.csv", index=False) #index = false pour ne pas afficher les index
+#df.to_csv("data.csv", index=False) #index = false pour ne pas afficher les index
 #Sauvegarder les données dans un fichier excel
-df.to_excel("data.xlsx")
+#df.to_excel("data.xlsx")
 
+#Visualisation des données 
+#Afficher les cinq premières lignes d'un dataframe
+print(df.head())
+#Afficher les 3 dernières lignes d'un dataframe
+print(df.tail(3))
+
+#Afficher les informations sur le head
+print(df.info())
+
+#Afficher des statistiques détaillées
+print(df.describe())
+
+#La séléction et l'indexation
+print(df[["Name" , "Age"]]) #Afficher les colonnes name et age du tableau
