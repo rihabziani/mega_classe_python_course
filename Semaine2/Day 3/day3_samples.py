@@ -43,3 +43,28 @@ print(df.describe())
 
 #La séléction et l'indexation
 print(df[["Name" , "Age"]]) #Afficher les colonnes name et age du tableau
+
+#Filtrage
+print("Faire un filtre")
+print(df[df["Age"] > 25])
+
+#Selection par position
+print("Selection première ligne ")
+print(df.iloc[0])
+#Name    Alice
+#Age        25
+
+#Afficher première colonne
+print(df.iloc[:,0])
+#0    Alice
+#1      Bob
+
+#Selection par le label (étiqutte)
+print("--------------------E1")
+print(df.loc[0])
+#Name    Alice
+#Age        25
+print("-------------------E2")
+print(df.loc[:, "Name"])
+#0    Alice
+#1      Bob
